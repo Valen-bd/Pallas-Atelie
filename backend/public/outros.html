@@ -135,12 +135,13 @@
             avatar.setAttribute('aria-hidden', 'true');
             if (profile.avatar) {
                 avatar.type = 'button';
-                avatar.classList.add('discover-avatar-button');
+                avatar.classList.add('discover-avatar-button', 'has-image');
                 avatar.setAttribute('aria-label', `Visualizar foto de ${profile.nome || 'Usuário'}`);
                 avatar.removeAttribute('aria-hidden');
                 const image = document.createElement('img');
                 image.src = profile.avatar;
                 image.alt = '';
+                image.style.display = 'block';
                 image.style.width = '100%';
                 image.style.height = '100%';
                 image.style.objectFit = 'cover';
